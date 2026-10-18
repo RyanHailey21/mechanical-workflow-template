@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "Synthetic coupon starter",
+    "scope": "Demonstration only; no hardware or manufacturing approval",
+    "frame": "Centered Cartesian mm; +Z thickness"
+  },
+  "facts": {
+    "width": {
+      "value": 10,
+      "unit": "mm",
+      "status": "documented",
+      "source": "Synthetic demonstration only; replace for your project."
+    },
+    "depth": {
+      "value": 8,
+      "unit": "mm",
+      "status": "documented",
+      "source": "Synthetic demonstration only; replace for your project."
+    },
+    "height": {
+      "value": 2,
+      "unit": "mm",
+      "status": "documented",
+      "source": "Synthetic demonstration only; replace for your project."
+    },
+    "minimum_height": {
+      "value": 1,
+      "unit": "mm",
+      "status": "documented",
+      "source": "Synthetic demonstration only; replace for your project."
+    },
+    "tolerance": {
+      "value": 0.001,
+      "unit": "mm",
+      "status": "documented",
+      "source": "Synthetic demonstration only; replace for your project."
+    }
+  },
+  "derived": {},
+  "contracts": [
+    {
+      "id": "minimum_thickness",
+      "left": "height",
+      "right": "minimum_height",
+      "relation": "ge",
+      "tolerance": "tolerance"
+    }
+  ],
+  "models": {
+    "coupon": {
+      "template": "cad/coupon.py.tpl",
+      "parameters": {
+        "width": "width",
+        "depth": "depth",
+        "height": "height"
+      },
+      "units": {
+        "width": "mm",
+        "depth": "mm",
+        "height": "mm"
+      }
+    }
+  },
+  "manual_checks": [
+    {
+      "id": "acceptance",
+      "status": "open",
+      "description": "Replace with project-specific hardware, access, motion and manufacturing acceptance checks."
+    }
+  ]
+}
