@@ -7,6 +7,6 @@
   "freecad": {
     "repository": "https://github.com/RyanHailey21/freecad-mcp.git",
     "branch": "feat/assembly-diagnostics",
-    "commit": "356334d152b9a2bfa8f7d49d4a2cbb8b908b095d"
+    "commit": "7758c988e62fb823f25d1af68362a57750eb9a17"
   }
 }
