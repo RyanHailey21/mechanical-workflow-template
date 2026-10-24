@@ -1,3 +1,6 @@
 artifacts/
+build/
+build-request.json
+deliverables/
 __pycache__/
 .venv/

@@ -3,7 +3,21 @@
   "project": {
     "name": "Synthetic coupon starter",
     "scope": "Demonstration only; no hardware or manufacturing approval",
-    "frame": "Centered Cartesian mm; +Z thickness"
+    "frame": "Centered Cartesian mm; +Z thickness",
+    "mode": "prototype",
+    "deliverable": "A printable coupon design package",
+    "manufacturing": [
+      "3d_printed"
+    ],
+    "budget": "Set for your project",
+    "protected_paths": [
+      "deliverables"
+    ],
+    "done": [
+      "Current CAD exports",
+      "One practical review",
+      "Versioned build package"
+    ]
   },
   "facts": {
     "width": {
@@ -44,7 +58,12 @@
       "left": "height",
       "right": "minimum_height",
       "relation": "ge",
-      "tolerance": "tolerance"
+      "tolerance": "tolerance",
+      "decision": "Minimum printable thickness",
+      "invalidated_by": [
+        "height",
+        "minimum_height"
+      ]
     }
   ],
   "models": {
@@ -59,14 +78,32 @@
         "width": "mm",
         "depth": "mm",
         "height": "mm"
-      }
+      },
+      "formats": [
+        "step",
+        "stl"
+      ],
+      "quantity": 1,
+      "orientation": "+Z thickness; flat on bed",
+      "result_name": "coupon"
     }
   },
   "manual_checks": [
     {
-      "id": "acceptance",
-      "status": "open",
-      "description": "Replace with project-specific hardware, access, motion and manufacturing acceptance checks."
+      "id": "practical_review",
+      "required": true,
+      "models": [
+        "coupon"
+      ],
+      "stages": [
+        "prototype",
+        "release"
+      ],
+      "description": "Inspect printable file, size, interfaces and required assembly access; record actual observations once."
     }
+  ],
+  "build_directory": "build",
+  "package_documents": [
+    "requirements.md"
   ]
 }

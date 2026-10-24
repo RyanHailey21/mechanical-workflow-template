@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "Synthetic mated belt mechanism",
+    "scope": "Demonstration only; no hardware or manufacturing approval",
+    "frame": "Centered Cartesian mm; +Z thickness",
+    "mode": "prototype",
+    "deliverable": "A printable coupon design package",
+    "manufacturing": [
+      "3d_printed"
+    ],
+    "budget": "Set for your project",
+    "protected_paths": [
+      "deliverables"
+    ],
+    "done": [
+      "Current CAD exports",
+      "One practical review",
+      "Versioned build package"
+    ]
+  },
+  "facts": {
+    "width": {
+      "value": 100,
+      "unit": "mm",
+      "status": "documented",
+      "source": "Synthetic demonstration only; replace for your project."
+    },
+    "depth": {
+      "value": 8,
+      "unit": "mm",
+      "status": "documented",
+      "source": "Synthetic demonstration only; replace for your project."
+    },
+    "height": {
+      "value": 2,
+      "unit": "mm",
+      "status": "documented",
+      "source": "Synthetic demonstration only; replace for your project."
+    },
+    "minimum_height": {
+      "value": 1,
+      "unit": "mm",
+      "status": "documented",
+      "source": "Synthetic demonstration only; replace for your project."
+    },
+    "tolerance": {
+      "value": 0.001,
+      "unit": "mm",
+      "status": "documented",
+      "source": "Synthetic demonstration only; replace for your project."
+    }
+  },
+  "derived": {},
+  "contracts": [
+    {
+      "id": "minimum_thickness",
+      "left": "height",
+      "right": "minimum_height",
+      "relation": "ge",
+      "tolerance": "tolerance",
+      "decision": "Minimum printable thickness",
+      "invalidated_by": [
+        "height",
+        "minimum_height"
+      ]
+    }
+  ],
+  "models": {
+    "mechanism": {
+      "template": "cad/mechanism.py.tpl",
+      "parameters": {
+        "width": "width"
+      },
+      "units": {
+        "width": "mm"
+      },
+      "result_name": "mechanism",
+      "formats": [
+        "step"
+      ],
+      "quantity": 1,
+      "assembly": true
+    }
+  },
+  "manual_checks": [
+    {
+      "id": "practical_review",
+      "required": true,
+      "models": [
+        "mechanism"
+      ],
+      "stages": [
+        "prototype",
+        "release"
+      ],
+      "description": "Inspect printable file, size, interfaces and required assembly access; record actual observations once."
+    }
+  ],
+  "build_directory": "build",
+  "package_documents": [
+    "README.md"
+  ],
+  "assembly_model": "mechanism"
+}
