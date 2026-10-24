@@ -25,5 +25,6 @@ followed by another complete CAD run.
 
 No physical fabrication, stress qualification, continuous collision certification or cross-platform
 CAD execution is claimed. The existing Windows/Linux template CI remains available for portable
-standard-library tests. Changes are local commits until explicitly published/deployed.
+standard-library tests. The tested MCP revisions are now published on the branches in servers.json.
+Installation and live activation are separate: confirm the loaded revision with toolchain_status.
 

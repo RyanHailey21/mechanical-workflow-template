@@ -75,7 +75,8 @@ Do not reopen a passing decision without a relevant change or concrete failure.
 ## Tooling and portability
 
 Use existing MCP servers pinned in servers.json; no new workflow server is required.
-The current pins are local development commits, not yet published or activated in the running MCPs.
+The pinned MCP revisions are published on the listed branches. Install those revisions and restart
+your MCP connections; use toolchain_status to confirm activation rather than assuming it from config.
 See VALIDATION.md for the bounded test results and MIGRATION.md for adoption into an existing project.
 `toolchain_status(expected_revision=..., probe_freecad=true)` distinguishes running and installed
 code and performs an optional bounded ping. Config changes alone do not prove a running update.

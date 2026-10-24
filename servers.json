@@ -3,12 +3,12 @@
     "repository": "https://github.com/RyanHailey21/build123d-mcp.git",
     "branch": "feat/freecad-assembly",
     "commit": "91d2acfa2aea91c5261eb28f7ea697f6bfbf9943",
-    "availability": "local-unpublished"
+    "availability": "published"
   },
   "freecad": {
     "repository": "https://github.com/RyanHailey21/freecad-mcp.git",
     "branch": "feat/assembly-diagnostics",
     "commit": "ab16884b8d537e0a8b52bd04611fed6b4c97a5bd",
-    "availability": "local-unpublished"
+    "availability": "published"
   }
 }
