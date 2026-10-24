@@ -47,6 +47,9 @@ bill-of-materials.json from its registry receipt, and includes editable sources 
 
 ## Structure
 
+For renders, animations and PCB/mechanical assembly handoffs, use [PRESENTATION.md](PRESENTATION.md).
+It covers native populated-board exports, reusable versus project-specific code, and bounded checks.
+
 - README.md / AGENTS.md: entry point and short operating rules.
 - project.json / requirements.md: active facts, decisions, outputs and finite completion criteria.
 - cad/: editable constructors; larger projects use parts/, assemblies/ and parameters/ as needed.

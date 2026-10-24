@@ -1,5 +1,13 @@
 # Bounded validation — 2026-10-23
 
+## Presentation workflow addition — 2026-10-24
+
+Added `PRESENTATION.md` and README navigation only. It documents native PCB exports, project
+adapters versus reusable tools, scratch scenes, provenance and finite presentation checks.
+`workflow.py status` still reports the unchanged synthetic starter; no geometry or example passes
+were generated. The related EasyEDA branch adds the native export wrapper with four synthetic
+tests, TypeScript checking, a distribution build and the existing 36-case execution regression suite.
+
 Scope: reusable workflow/template and MCP tooling only. No robot or PCB sources, released
 geometry, manufacturing files or installed MCP configuration were edited.
 
